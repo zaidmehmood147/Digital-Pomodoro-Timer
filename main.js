@@ -16,7 +16,7 @@ startBtn.addEventListener('click', () => {
     updateDisplay();    
     if (timeLeft === 0) {
       clearInterval(timerId);
-      alert("Time is up!");
+      alert("Time is up!");//
     }
   }, 1000);
 });
